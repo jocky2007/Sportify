@@ -1,0 +1,44 @@
+name: sportify
+description: "Sportify - a sports highlights streaming app built with Flutter (Mobile Computing university project)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Dart 3.6 ships with Flutter 3.27. We need Flutter 3.27+ because the code
+  # uses Color.withValues(), which replaced the deprecated withOpacity().
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS-style icons (included by default in new Flutter projects).
+  cupertino_icons: ^1.0.8
+
+  # Calls TheSportsDB's free REST API (matches and players).
+  http: ^1.2.2
+
+  # Saves the signed-up accounts on the phone (key-value storage).
+  shared_preferences: ^2.3.3
+
+  # Plays video files stored inside the app (assets/videos/).
+  video_player: ^2.9.2
+
+  # SHA-256 hashing so passwords are not stored as plain text.
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lint rules that help keep the code clean.
+  flutter_lints: ^5.0.0
+
+flutter:
+  # Enables the Material Icons font (Icons.sports_soccer, Icons.play_arrow, ...).
+  uses-material-design: true
+
+  # Local video files live in this folder.
+  assets:
+    - assets/videos/
